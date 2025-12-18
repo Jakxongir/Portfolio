@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мое Портфолио</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Portfolio</a>
+      <ul class = "nav-menu">
+        <li><a href="#home" class="active">Главная</a></li>
+        <li><a href="#portfolio">Портфолио</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <span class="close-menu">&times;</span>
+    <ul class="nav-menu">
+      <li><a href="#home" class="active">Главная</a></li>
+      <li><a href="#portfolio">Портфолио</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero section parallax-section">
+    <div class="parallax-bg"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Привет, я <span style="color: var(--accent)">Жахонгир</span></h1>
+      <p class="hero-subtitle">Full-stack разработчик и дизайнер, создающий цифровые решения с душой.</p>
+      <button class="hero-btn ripple">Связаться со мной</button>
+      <div class="profile-pic-wrapper">
+        <img src="https://via.placeholder.com/250/3498db/ffffff?text=Photo" alt="Алексей" class="profile-pic">
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio section">
+    <div class="container">
+      <h2 class="section-title scroll-reveal">Мое Портфолио</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item scroll-reveal">
+          <img src="https://via.placeholder.com/600x400/2ecc71/ffffff?text=Project+1" alt="Проект 1">
+          <div class="portfolio-overlay">
+            <h3>Проект 1</h3>
+            <p>Веб-приложение для управления задачами</p>
+          </div>
+        </div>
+        <div class="portfolio-item scroll-reveal">
+          <img src="https://via.placeholder.com/600x400/e74c3c/ffffff?text=Project+2" alt="Проект 2">
+          <div class="portfolio-overlay">
+            <h3>Проект 2</h3>
+            <p>Мобильное приложение для фитнеса</p>
+          </div>
+        </div>
+        <div class="portfolio-item scroll-reveal">
+          <img src="https://via.placeholder.com/600x400/9b59b6/ffffff?text=Project+3" alt="Проект 3">
+          <div class="portfolio-overlay">
+            <h3>Проект 3</h3>
+            <p>Интернет-магазин одежды</p>
+          </div>
+        </div>
+        <div class="portfolio-item scroll-reveal">
+          <img src="https://via.placeholder.com/600x400/f1c40f/ffffff?text=Project+4" alt="Проект 4">
+          <div class="portfolio-overlay">
+            <h3>Проект 4</h3>
+            <p>CRM-система для малого бизнеса</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <h2 class="section-title scroll-reveal">Обо мне</h2>
+      <div class="about-content scroll-reveal">
+        <p>Я — опытный full-stack разработчик с более чем 5 годами опыта в создании веб-приложений. Моя страсть — это сочетание технической точности и эстетики пользовательского опыта.</p>
+        <p>Я работаю с современными технологиями: React, Node.js, Express, MongoDB, PostgreSQL, TypeScript, Tailwind CSS и другими.</p>
+        <div class="skills">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">UI/UX Design</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Docker</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <h2 class="section-title scroll-reveal">Связаться со мной</h2>
+      <div class="contact-form scroll-reveal">
+        <div class="form-group">
+          <input type="text" placeholder="Ваше имя" class="form-input">
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Ваш email" class="form-input">
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Сообщение" class="form-textarea"></textarea>
+        </div>
+        <button class="submit-btn ripple">Отправить сообщение</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Жахонгир. Все права защищены.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📧</a>
+        <a href="#" class="social-link">📱</a>
+        <a href="#" class="social-link">💻</a>
+        <a href="#" class="social-link">🐦</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
